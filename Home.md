@@ -4,8 +4,11 @@
 
 ### Group 6
 Harsh Jobanputra
+
 Khadija Hasta
+
 Pravesh Jain
+
 Sankalp Kasle
 
 We are proposing an application which would generate Captions determined from the results obtained from the Google Cloud Vision API. Our interface would essentially have an Upload button for uploading images of a Facebook user. This image would then be stored in the Google Datastore where we would check for the duplication of the image by checking for the URL entries.
