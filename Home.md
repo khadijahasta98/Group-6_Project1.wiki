@@ -16,4 +16,6 @@ We are proposing an application which would generate advertisements determined f
 We would then pass the unique image to the Google Cloud Vision API for computer vision analysis, where it would determine the various features retrieved from the image such as Objects, Labels, Faces, Landmarks, Text etc.
 Next we would develop an additional service which on running would take the keywords of the objects present in the image to generate advertisements relatable to the user.
 
+MOCKUP -
+
 
