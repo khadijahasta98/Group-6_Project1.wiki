@@ -1,4 +1,4 @@
-# GROUP 6
+# PROJECT 1 - GROUP 6
 
 _**Harsh Jobanputra**_
 
